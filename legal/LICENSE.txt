@@ -1,0 +1,46 @@
+WORKING WITH FOLDERS — END-USER LICENSE
+Freeware · M0rlinus
+
+1. Free use
+You may install and use Working with Folders free of charge for personal,
+professional, business, educational, public-sector and other organizational
+purposes, on any number of computers, without a time limit. There is no
+registration, product key or activation requirement. Optional donations
+are entirely voluntary and do not unlock features, updates or support.
+The CMD and EXE distributions contain the same application features.
+
+2. Copies and distribution
+You may make copies needed for your own permitted use, including backups
+and internal installation within your organization. You may freely share
+official download links, recommend the application and publish reviews.
+Public redistribution of the application, its installers or archives
+(including rehosting unchanged archives), resale, or distribution of
+modified or bundled copies requires prior permission from the publisher,
+except where applicable law grants rights that cannot be restricted.
+
+3. Ownership and third-party rights
+The application's private source code is not supplied under this license.
+No transfer of ownership or permission to misrepresent authorship is
+granted. This license covers only rights held by the publisher. Third-party
+components are governed by their own licenses, supplied separately in
+THIRD_PARTY_NOTICES.txt; their rights and conditions remain unaffected.
+
+4. Safety
+Obtain the installation archive from an official download source. Copies
+from unofficial sources may have been modified or contain malicious
+software. Compare its SHA-256 checksum with the checksum published for
+that exact file on the official download page. A checksum is an integrity
+check, not a guarantee of safety or a digital signature. Keep backups
+of important data and do not turn off Windows security protections.
+
+5. Warranty and liability
+To the extent permitted by applicable law, the application is provided
+as is, without a contractual guarantee of uninterrupted, error-free
+operation or fitness for a particular purpose. Nothing in this license
+excludes liability, warranties, remedies or other rights that cannot be
+excluded by law.
+
+6. Mandatory rights
+Nothing in these terms limits any non-waivable statutory rights,
+including applicable rights concerning lawful backup, study, testing,
+interoperability or other legally permitted use.
