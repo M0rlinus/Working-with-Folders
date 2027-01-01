@@ -1,0 +1,13 @@
+/* Language selector only. Shared header/footer geometry lives exclusively in styles.css. */
+.language-menu{position:relative;min-width:0;flex:0 1 auto;max-width:100%;font-size:.82rem;color:var(--ink)}
+.language-menu summary{cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:.5rem .55rem;background:var(--surface);min-height:38px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.language-options{position:absolute;inset-inline-end:0;z-index:20;display:flex;flex-direction:column;gap:.12rem;width:min(30rem,calc(100vw - 3rem));max-height:min(65vh,28rem);overflow:auto;padding:.6rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);box-shadow:0 6px 22px #0003}
+.language-options a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:.75rem;padding:.38rem .5rem;overflow-wrap:anywhere;border-radius:4px;text-decoration:none}.language-native{text-align:start;justify-self:start;unicode-bidi:isolate}.language-english{color:var(--muted);text-align:left}.language-separator{width:100%;margin:.28rem 0;border:0;border-top:1px solid var(--line);flex:none}.language-options a:hover,.language-options a:focus-visible{background:var(--subtle)}
+.language-options a[aria-current]{background:var(--subtle);font-weight:750}
+
+:root[dir=rtl] .skip{left:auto;right:1rem}
+:root[dir=rtl] .checksum code,:root[dir=rtl] #contact-reply{direction:ltr;unicode-bidi:isolate}
+@media(max-width:640px){.language-options{position:fixed;inset-inline:1rem;width:auto;max-height:60vh;margin-top:.35rem}}
+
+:root[dir=rtl] .language-options{left:0;right:auto}
+@media(max-width:640px){:root[dir=rtl] .language-options{left:1rem;right:1rem}}
