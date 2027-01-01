@@ -4,6 +4,8 @@ Independent Windows software by M0rlinus.
 
 Make everyday file management simpler. Copy and move files and folders directly from Windows File Explorer.
 
+**Official website:** [Working with Folders — website, downloads and guide in 47 languages](https://m0rlinus.github.io/Working-with-Folders/)
+
 ## Features
 
 - **Copy and open / Move and open:** Open the destination folder as copying or moving begins.
@@ -24,6 +26,7 @@ Tested on Windows 11 (64-bit, x64). Other Windows versions and processor archite
 
 ## Documentation and support
 
+- [Multilingual illustrated guide with demonstration videos](https://m0rlinus.github.io/Working-with-Folders/guide/index.html)
 - [Installation and usage guide](GUIDE.md)
 - [Release information](RELEASES.md)
 - [End-user license](legal/LICENSE.txt)
