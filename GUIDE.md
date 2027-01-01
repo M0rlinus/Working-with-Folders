@@ -1,47 +1,87 @@
-# Working with Folders — User guide
+# Installation and usage guide
 
-The first public release is being prepared. Downloads are not yet available.
+Learn how to install and use Working with Folders.
 
-Developed and tested on Windows 11 (64-bit, x64). Other Windows versions and processor architectures are not claimed as supported.
+## Installation
 
-## Install or update
+Choose the standard graphical EXE installer or the compact alternative CMD installer on the **“Download”** page. Both provide the same features.
 
-- Download one complete official CMD or EXE archive when available. Compare its SHA-256 with the published checksum.
-- Extract all files into the same folder and run Install.cmd or Install.exe for your chosen edition. Do not mix editions or versions.
-- Finish active transfers before installing or uninstalling. Keep saved lists when updating if desired.
+Extract the entire ZIP into one folder. Run Install.exe (EXE) or Install.cmd (CMD) and follow the prompts.
 
-## Copy or move
+Do not mix files from different versions or editions.
 
-- Select files or folders in File Explorer, then right-click. If needed, choose Show more options to open the classic context menu.
-- Choose Copy to folder or Move to folder. Use a favorite or choose another folder.
-- Optionally open the destination folder as the copy or move begins.
+## Copy or move files and folders
+
+Select files or folders in File Explorer and right-click. Select **“Show more options”** if needed.
+
+Choose **“Copy to folder”** or **“Move to folder”**, then select a saved destination or **“Choose another folder...”** to browse for a different location.
+
+## Copy and open / Move and open
+
+Use **“Copy and open”** or **“Move and open”** to open the destination folder as the transfer begins.
 
 ## Local network folders
 
-- Work with accessible shared folders on your local network, subject to Windows access and permissions.
+Select an accessible shared folder on your local network as the destination. Windows access permissions apply.
 
-## Folder history and favorites
+## History
 
-- Access up to six recently used destinations.
-- Save and reorder up to six frequently used destinations.
-- Use the language selector in Settings and About. Automatic follows the Windows display language; a manual choice overrides it. Windows-controlled dialogs may still use the Windows language.
-- 47 interface languages are included in the current program catalogue; final language coverage is pending acceptance.
+Working with Folders automatically remembers the destination folders you confirm when copying or moving files and folders, provided they are not already in Favorites.
+
+History keeps up to six recent destinations and updates as you confirm new ones. Select a folder directly from **“HISTORY”** in the Copy or Move menu instead of browsing to it again.
+
+A destination can appear in History even if the transfer is later cancelled or fails. History records confirmed destinations, not completed transfers.
+
+History is also the starting point for creating your personal collection of favorite folders.
+
+## Favorites
+
+Favorites provide quick access to the folders you use regularly. You can keep up to six favorite destinations independently of your recent History. Choose a folder directly from **“FAVORITES”** in the Copy or Move menu.
+
+To add a folder to Favorites, first confirm it as a destination for copying or moving. Once it appears in **“HISTORY”**, you can add it in two ways:
+
+Directly from the context menu: click the empty star **“☆”** beside a History destination in **“Copy to folder”** or **“Move to folder”**. To remove a favorite, click its filled star **“★”**.
+
+Through the favorites manager: open **“Manage favorites...”** in the Copy or Move menu, select a folder from History and click **“Add to favorites”**.
+
+Use **“Manage favorites...”** for more precise control. Select a favorite and use **“Up”**, **“Down”** or **“Remove”** to change its position or remove it. Adding a favorite moves its entry from History to Favorites. Removing it deletes only the saved entry, not the actual folder or its contents.
+
+## Language and settings
+
+Open **“Settings and About Working with Folders...”** and select your language at the upper right (upper left in right-to-left program languages). **“Automatic (Windows)”** follows the Windows display language; a manual choice overrides it.
+
+Reopen the context menu to refresh its labels. Windows-controlled dialogs may still use the Windows language.
 
 ## Backup and restore
 
-- Save a .wwfbackup in Settings. It contains saved folder paths, not the files themselves. Keep it private.
-- Restoring replaces your saved lists. If you have existing lists, choose whether to save a safety copy first, restore without a copy, or cancel.
+In **“Settings and About Working with Folders...”**, select **“Save backup”** to save Favorites and History as a .wwfbackup file. It stores folder paths, not their contents; keep it private.
 
-## Updates and uninstall
+Select **“Restore backup”** and choose the file. Restoring replaces the current lists. If lists exist, save a safety copy first, restore without a copy, or cancel.
 
-- Check for updates in Settings and About when the service is available. Automatic checking is optional and off by default; updates are installed manually.
-- Use the uninstall shortcut for your installed edition. Choose whether to keep saved lists when offered. Follow any actual cleanup or restart instructions shown.
+## Checking for updates
+
+Manual check: open **“Settings and About Working with Folders...”** and select **“Check for updates”** to find out if a newer version is available.
+
+Automatic checks: enable **“Automatically check for updates”**. When enabled, the program checks when you open Settings and About if no successful check has occurred in the last 14 days. The option is off by default. There is no continuously running background process.
+
+If a newer version is available, you can select **“Open download page”**. The program does not automatically download or install updates. Online checking requires an active update service.
+
+## Update or uninstall
+
+Finish active transfers before running the installer for the newer version. When updating, choose whether to keep saved Favorites and History when offered.
+
+To uninstall, use the installed edition’s uninstall shortcut. Choose whether to keep the saved lists when offered and follow any cleanup instructions shown.
 
 ## Feedback and support
 
-- Online reporting is not activated in the current build. When enabled, sending requires your review and explicit approval of the exact report.
-- Feedback requires a comment; a reply email is optional. A problem report can include an optional description and reply email, and limited technical information.
-- The report limit is 10 KB per report ZIP, with up to 3 sending attempts in 24 hours and 9 in 7 days. A failed or unconfirmed attempt can consume an attempt.
-- Do not include passwords, private paths, personal data or unredacted logs. A report whose delivery is unconfirmed may already have been received.
+When available, use **“Report a problem”** for an issue or **“Send feedback”** to share suggestions. Review the report before approving submission. A reply email is optional.
 
-See the [license](legal/LICENSE.txt) and [release information](RELEASES.md).
+Use **“Contact”** on this website for questions or attachments.
+
+## Support the developer
+
+If you enjoy using Working with Folders and would like to support its continued development, you can make a voluntary donation using the **“Support the developer”** button.
+
+Donations are entirely optional.
+
+Thank you for using Working with Folders and for your support.
