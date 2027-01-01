@@ -11,16 +11,16 @@ Make everyday file management simpler. Copy and move files and folders directly 
 - **Folder history:** Quickly return to your six most recent destinations.
 - **Favorites:** Keep up to six favorite folders within easy reach.
 - **Backup and restore:** Save and restore your personal folder lists.
-- **47 languages:** Use the application in your preferred language. Final language coverage is pending acceptance.
-- **Privacy and control:** Works offline. When online reporting is available, reports are sent only with your approval.
-- **Two installation options:** Choose a compact CMD or graphical EXE installer.
+- **47 languages:** Use the application in your preferred language.
+- **Privacy and control:** Works offline. Reports are sent only with your approval.
+- **Two installation options:** Choose a standard graphical EXE installer or a compact alternative CMD installer.
 - **Completely free:** Personal and business use. No registration or activation.
 
 ## Release status
 
-The first public release is being prepared. Downloads are not yet available.
+Version 0.69 — [CMD and EXE downloads](https://github.com/M0rlinus/Working-with-Folders/releases/tag/v0.69).
 
-Developed and tested on Windows 11 (64-bit, x64). Other Windows versions and processor architectures are not claimed as supported.
+Tested on Windows 11 (64-bit, x64). Other Windows versions and processor architectures have not been verified.
 
 ## Documentation and support
 
@@ -32,6 +32,6 @@ Developed and tested on Windows 11 (64-bit, x64). Other Windows versions and pro
 
 Free for personal and organizational use on any number of computers, subject to the end-user license. No registration or activation. Donations are voluntary. Share official download links; public redistribution of archives requires permission, subject to statutory rights.
 
-Use only official downloads. Unofficial copies may contain modified or malicious software. Do not disable Windows security protections.
+Download only from official sources and keep Windows security protections enabled.
 
 This repository is intended for release information, documentation and user support. Application source code is not distributed here.
