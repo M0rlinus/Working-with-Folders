@@ -20,7 +20,7 @@ Make everyday file management simpler. Copy and move files and folders directly 
 
 ## Release status
 
-Version 0.69 — [CMD and EXE downloads](https://github.com/M0rlinus/Working-with-Folders/releases/tag/v0.69).
+Version 0.73 — [CMD and EXE downloads](https://github.com/M0rlinus/Working-with-Folders/releases/tag/v0.73).
 
 Tested on Windows 11 (64-bit, x64). Other Windows versions and processor architectures have not been verified.
 
